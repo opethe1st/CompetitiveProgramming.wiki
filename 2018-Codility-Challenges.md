@@ -1,0 +1,1 @@
+You can find explanations for the Codility Challenges here
